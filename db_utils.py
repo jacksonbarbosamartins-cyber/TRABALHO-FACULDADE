@@ -1,0 +1,1 @@
+# Funções de banco de dados SQLite
